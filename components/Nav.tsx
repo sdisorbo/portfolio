@@ -13,17 +13,19 @@ const links = [
 export default function Nav() {
   const pathname = usePathname();
   return (
-    <nav className="sticky top-0 z-50 bg-offwhite/90 backdrop-blur border-b border-border">
-      <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <nav className="sticky top-0 z-50 px-4 pt-4">
+      <div className="max-w-5xl mx-auto px-6 py-3 rounded-full glass flex items-center justify-between">
         <Link href="/" className="font-semibold text-mahogany text-lg tracking-tight hover:text-accent transition-colors">
           Samuel DiSorbo
         </Link>
-        <div className="hidden md:flex items-center gap-6 text-sm">
+        <div className="hidden md:flex items-center gap-1 text-sm">
           {links.slice(1).map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className={`transition-colors hover:text-accent ${pathname === l.href ? "text-accent font-medium" : "text-mahogany/70"}`}
+              className={`px-3.5 py-1.5 rounded-full transition-all hover:text-accent ${
+                pathname === l.href ? "glass-btn text-accent font-medium" : "text-mahogany/70 hover:bg-white/30"
+              }`}
             >
               {l.label}
             </Link>

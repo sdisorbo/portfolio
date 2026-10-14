@@ -191,7 +191,7 @@ export default async function Interests() {
           ].map((tier) => (
             <div
               key={tier.range}
-              className="rounded-xl border border-border bg-card p-3"
+              className="rounded-2xl glass p-3"
               style={{ borderLeft: `4px solid ${tier.color}` }}
             >
               <p className="text-sm font-semibold text-mahogany">{tier.range}</p>
@@ -240,7 +240,7 @@ export default async function Interests() {
           <>
             {/* Stat cards */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-2">
-              <div className="p-5 rounded-xl border border-border bg-card">
+              <div className="p-5 rounded-2xl glass">
                 <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-2">ELO Rating</p>
                 <p className="text-3xl font-bold text-mahogany">{Math.round(bosStanding.elo_rating)}</p>
                 <p className="text-xs text-mahogany/50 mt-1">
@@ -249,17 +249,17 @@ export default async function Interests() {
                   </span>
                 </p>
               </div>
-              <div className="p-5 rounded-xl border border-border bg-card">
+              <div className="p-5 rounded-2xl glass">
                 <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-2">League Rank</p>
                 <p className="text-3xl font-bold text-mahogany">#{bosStanding.rank}</p>
                 <p className="text-xs text-mahogany/50 mt-1">of 30 teams</p>
               </div>
-              <div className="p-5 rounded-xl border border-border bg-card">
+              <div className="p-5 rounded-2xl glass">
                 <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-2">Record</p>
                 <p className="text-3xl font-bold text-mahogany">{bosStanding.wins}–{bosStanding.losses}</p>
                 <p className="text-xs text-mahogany/50 mt-1">Run diff: {bosStanding.run_diff > 0 ? `+${bosStanding.run_diff}` : bosStanding.run_diff}</p>
               </div>
-              <div className="p-5 rounded-xl border border-border bg-card">
+              <div className="p-5 rounded-2xl glass">
                 <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-2">Playoff Odds</p>
                 <p className="text-3xl font-bold text-mahogany">{pct(bosStanding.playoff_probability)}</p>
                 <p className="text-xs text-mahogany/50 mt-1">make playoffs</p>
@@ -269,15 +269,15 @@ export default async function Interests() {
             {/* Playoff round odds */}
             {bosOdds && (
               <div className="grid grid-cols-3 gap-4 mt-4">
-                <div className="p-4 rounded-xl border border-border bg-card text-center">
+                <div className="p-4 rounded-2xl glass text-center">
                   <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-1">Win Div. Series</p>
                   <p className="text-2xl font-semibold text-mahogany">{pct(bosOdds.win_ds)}</p>
                 </div>
-                <div className="p-4 rounded-xl border border-border bg-card text-center">
+                <div className="p-4 rounded-2xl glass text-center">
                   <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-1">Win Ch. Series</p>
                   <p className="text-2xl font-semibold text-mahogany">{pct(bosOdds.win_cs)}</p>
                 </div>
-                <div className="p-4 rounded-xl border border-border bg-card text-center">
+                <div className="p-4 rounded-2xl glass text-center">
                   <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-1">Win World Series</p>
                   <p className="text-2xl font-semibold text-mahogany">{pct(bosOdds.win_ws)}</p>
                 </div>

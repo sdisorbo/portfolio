@@ -21,7 +21,7 @@ export default function Blog() {
             key={post.url + post.date}
             href={post.url}
             target="_blank"
-            className="group flex items-start justify-between p-6 rounded-xl border border-border bg-card hover:border-accent hover:shadow-md transition-all duration-200"
+            className="group flex items-start justify-between p-6 rounded-2xl glass glass-hover"
           >
             <div>
               <h2 className="font-semibold text-mahogany group-hover:text-accent transition-colors mb-1">{post.title}</h2>

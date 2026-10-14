@@ -18,7 +18,7 @@ export default function ChessRatingChart({ data }: { data: RatingEntry[] }) {
   }
 
   return (
-    <div className="mt-6 p-4 rounded-xl border border-border bg-card">
+    <div className="mt-6 p-4 rounded-2xl glass">
       <ResponsiveContainer width="100%" height={280}>
         <LineChart data={data} margin={{ top: 8, right: 16, left: 0, bottom: 0 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#E8E0D8" />

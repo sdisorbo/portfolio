@@ -22,12 +22,13 @@ export default function ProjectCard({
   return (
     <Wrapper
       {...(wrapperProps as any)}
-      className={`group relative block aspect-square overflow-hidden rounded-xl border bg-mahogany transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-accent/20 ${
+      className={`group relative block aspect-square overflow-hidden rounded-3xl glass glass-hover p-2 ${
         todo
-          ? "border-dashed border-border opacity-60"
-          : "border-border hover:border-accent"
+          ? "border-dashed opacity-60"
+          : ""
       }`}
     >
+      <div className="relative h-full w-full overflow-hidden rounded-[1.1rem] bg-mahogany">
       {/* Cover image (dimmed with alpha) */}
       {cover ? (
         <img
@@ -65,8 +66,8 @@ export default function ProjectCard({
         </div>
       )}
 
-      {/* Overlaid content */}
-      <div className="absolute inset-x-0 bottom-0 flex flex-col gap-2.5 p-5">
+      {/* Overlaid content on a frosted glass panel */}
+      <div className="absolute inset-x-2 bottom-2 flex flex-col gap-2.5 rounded-2xl glass-dark p-4">
         <h3 className="line-clamp-3 text-lg font-semibold leading-snug text-offwhite drop-shadow-sm">
           {title}
         </h3>
@@ -80,7 +81,7 @@ export default function ProjectCard({
             {tags.slice(0, 5).map((tag) => (
               <span
                 key={tag}
-                className="rounded border border-offwhite/20 bg-offwhite/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wide text-offwhite/80 backdrop-blur-sm"
+                className="rounded-full border border-offwhite/25 bg-offwhite/15 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wide text-offwhite/80 backdrop-blur-sm"
               >
                 {tag}
               </span>
@@ -92,6 +93,7 @@ export default function ProjectCard({
             )}
           </div>
         )}
+      </div>
       </div>
     </Wrapper>
   );

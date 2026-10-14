@@ -65,7 +65,7 @@ export default function Professional() {
         <h2 className="text-2xl font-semibold mb-8">Experience</h2>
         <div className="space-y-8">
           {experience.map((role) => (
-            <div key={role.title + role.period} className="p-6 rounded-xl border border-border bg-card">
+            <div key={role.title + role.period} className="p-6 rounded-2xl glass">
               <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-1 mb-3">
                 <div>
                   <h3 className="font-semibold text-mahogany text-lg">{role.title}</h3>
@@ -89,7 +89,7 @@ export default function Professional() {
       {/* Technical Skills */}
       <section>
         <h2 className="text-2xl font-semibold mb-6">Technical Skills</h2>
-        <div className="p-6 rounded-xl border border-border bg-card space-y-3">
+        <div className="p-6 rounded-2xl glass space-y-3">
           {skills.map(({ label, items }) => (
             <div key={label} className="flex flex-col md:flex-row gap-1 md:gap-4 text-sm">
               <span className="font-medium text-mahogany w-28 flex-shrink-0">{label}</span>
@@ -102,7 +102,7 @@ export default function Professional() {
       {/* Extracurriculars */}
       <section>
         <h2 className="text-2xl font-semibold mb-6">Extracurricular / Awards</h2>
-        <div className="p-6 rounded-xl border border-border bg-card space-y-2">
+        <div className="p-6 rounded-2xl glass space-y-2">
           {extracurriculars.map((item) => (
             <p key={item} className="text-sm text-mahogany/70 leading-relaxed flex gap-2">
               <span className="mt-1.5 w-1 h-1 rounded-full bg-mahogany/30 flex-shrink-0" />

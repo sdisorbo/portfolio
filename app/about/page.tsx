@@ -5,11 +5,11 @@ export default function About() {
 
       {/* Avatar placeholder */}
       <div className="mb-10 flex items-center gap-6">
-        <div className="w-40 h-40 rounded-full overflow-hidden border border-border flex-shrink-0">
+        <div className="w-40 h-40 rounded-full overflow-hidden glass p-1.5 flex-shrink-0">
           <img
             src="/sam_fun_photo.png"
             alt="Samuel DiSorbo"
-            className="w-full h-full object-cover scale-125"
+            className="w-full h-full rounded-full object-cover scale-125"
             style={{ objectPosition: "15% 15%" }}
           />
         </div>

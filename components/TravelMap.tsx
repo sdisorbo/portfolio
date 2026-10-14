@@ -61,19 +61,19 @@ export default function TravelMap() {
   return (
     <div
       ref={containerRef}
-      className="relative w-full rounded-xl border border-border bg-card overflow-hidden"
+      className="relative w-full rounded-2xl glass overflow-hidden"
       onClick={() => setPopup(null)}
     >
       {/* Zoom buttons */}
       <div className="absolute top-3 right-3 z-10 flex flex-col gap-1">
         <button
           onClick={(e) => { e.stopPropagation(); setZoom((z) => Math.min(z * 1.5, 10)); }}
-          className="w-7 h-7 rounded bg-card border border-border text-mahogany hover:bg-accent/10 font-bold text-base flex items-center justify-center select-none"
+          className="w-7 h-7 rounded-full glass-btn text-mahogany font-bold text-base flex items-center justify-center select-none"
           aria-label="Zoom in"
         >+</button>
         <button
           onClick={(e) => { e.stopPropagation(); setZoom((z) => Math.max(z / 1.5, 1)); }}
-          className="w-7 h-7 rounded bg-card border border-border text-mahogany hover:bg-accent/10 font-bold text-base flex items-center justify-center select-none"
+          className="w-7 h-7 rounded-full glass-btn text-mahogany font-bold text-base flex items-center justify-center select-none"
           aria-label="Zoom out"
         >−</button>
       </div>
@@ -120,7 +120,7 @@ export default function TravelMap() {
       {/* Popup */}
       {popup && (
         <div
-          className="absolute z-20 bg-card border border-border rounded-xl shadow-lg p-4 w-52 pointer-events-auto"
+          className="!absolute z-20 glass rounded-2xl p-4 w-52 pointer-events-auto"
           style={{ left: popup.x, top: popup.y }}
           onClick={(e) => e.stopPropagation()}
         >

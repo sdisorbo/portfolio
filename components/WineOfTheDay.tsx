@@ -44,7 +44,7 @@ function WineFeatureCard({ wine, label }: { wine: Wine; label: string }) {
     .join(" · ");
 
   return (
-    <div className="flex flex-col gap-3 rounded-2xl border border-border bg-card p-6 shadow-sm">
+    <div className="flex flex-col gap-3 rounded-2xl glass glass-hover p-6">
       <div className="flex items-center gap-2">
         <span className={`h-2 w-2 rounded-full ${dot}`} />
         <span className="text-[10px] font-mono uppercase tracking-widest text-mahogany/40">

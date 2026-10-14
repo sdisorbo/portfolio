@@ -27,7 +27,7 @@ export default function RedSoxRatingChart({ data }: { data: RatingPoint[] }) {
   const lastIdx = formatted.length - 1;
 
   return (
-    <div className="mt-6 p-4 rounded-xl border border-border bg-card">
+    <div className="mt-6 p-4 rounded-2xl glass">
       <p className="text-xs uppercase tracking-widest text-mahogany/40 mb-4">ELO Rating History — 2025 Season</p>
       <ResponsiveContainer width="100%" height={280}>
         <ComposedChart data={formatted} margin={{ top: 8, right: 16, left: 0, bottom: 0 }}>

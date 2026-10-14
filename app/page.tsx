@@ -22,27 +22,27 @@ export default function Home() {
           <Link
             href="https://github.com/sdisorbo"
             target="_blank"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg border border-border bg-card text-mahogany/80 hover:text-accent hover:border-accent transition-all text-sm font-medium"
+            className="flex items-center gap-2 px-4 py-2 glass-btn text-mahogany/80 hover:text-accent text-sm font-medium"
           >
             <Github size={16} /> GitHub
           </Link>
           <Link
             href="https://www.linkedin.com/in/sam-disorbo-b51056220/"
             target="_blank"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg border border-border bg-card text-mahogany/80 hover:text-accent hover:border-accent transition-all text-sm font-medium"
+            className="flex items-center gap-2 px-4 py-2 glass-btn text-mahogany/80 hover:text-accent text-sm font-medium"
           >
             <Linkedin size={16} /> LinkedIn
           </Link>
           <Link
             href="/Sam_DiSorbo_6_9_26.pdf"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg border border-border bg-card text-mahogany/80 hover:text-accent hover:border-accent transition-all text-sm font-medium"
+            className="flex items-center gap-2 px-4 py-2 glass-btn text-mahogany/80 hover:text-accent text-sm font-medium"
           >
             <Download size={16} /> Download CV
           </Link>
           <Link
             href="https://www.thefantasyfootballers.com/author/sdisorbo/"
             target="_blank"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg border border-border bg-card text-mahogany/80 hover:text-accent hover:border-accent transition-all text-sm font-medium"
+            className="flex items-center gap-2 px-4 py-2 glass-btn text-mahogany/80 hover:text-accent text-sm font-medium"
           >
             <ExternalLink size={16} /> Fantasy Football Blog
           </Link>
@@ -55,7 +55,7 @@ export default function Home() {
           <Link
             key={s.href}
             href={s.href}
-            className="group p-6 rounded-xl border border-border bg-card hover:border-accent hover:shadow-md transition-all duration-200"
+            className="group p-6 rounded-2xl glass glass-hover"
           >
             <h2 className="font-semibold text-mahogany text-lg mb-2 group-hover:text-accent transition-colors">
               {s.label} →

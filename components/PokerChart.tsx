@@ -5,7 +5,7 @@ import { PokerSession } from "@/data/poker";
 export default function PokerChart({ sessions }: { sessions: PokerSession[] }) {
   if (sessions.length === 0) {
     return (
-      <div className="h-48 flex items-center justify-center rounded-xl border border-dashed border-border text-mahogany/30 text-sm">
+      <div className="h-48 flex items-center justify-center rounded-2xl glass border-dashed text-mahogany/30 text-sm">
         No sessions yet. The graph will get better. Probably.
       </div>
     );

@@ -7,10 +7,10 @@ interface InterestCardProps {
 export default function InterestCard({ title, description, mysterious = false }: InterestCardProps) {
   return (
     <div
-      className={`p-6 rounded-xl border transition-all duration-200 hover:shadow-md hover:scale-[1.01] ${
+      className={`p-6 rounded-2xl glass glass-hover ${
         mysterious
-          ? "border-mahogany/30 bg-mahogany text-offwhite"
-          : "border-border bg-card hover:border-accent"
+          ? "!bg-mahogany/80 text-offwhite"
+          : ""
       }`}
     >
       <h3 className={`font-semibold text-lg mb-2 ${mysterious ? "text-offwhite" : "text-mahogany"}`}>

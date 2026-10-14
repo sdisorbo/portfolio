@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import FluidBackground from "@/components/FluidBackground";
 import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -15,7 +16,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} bg-offwhite text-mahogany min-h-screen flex flex-col`}>
+      <body className={`${inter.className} text-mahogany min-h-screen flex flex-col`}>
+        <FluidBackground />
         <Nav />
         <main className="flex-1">{children}</main>
         <Footer />
