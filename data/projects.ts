@@ -51,6 +51,27 @@ export const projects: Project[] = [
     images: ["/samalytics7.3.png", "/mlbproject2.png", "/mlbproject3.png"],
   },
   {
+    title: "Samalytics NFL Engine",
+    description: "The NFL edition of my Samalytics sports-analytics sites. A margin-of-victory-adjusted ELO model rates every team, and 30,000-simulation Monte Carlo runs produce playoff odds for each club. A Games tab shows win probabilities and ELO swings for every matchup, with one-click shareable cards. Player pages go back to 1999 with EPA per play and field maps of real throws, targets, and runs, shaded against the league average at each spot. A Fantasy WAR tool recalculates wins above replacement live from your own league settings and includes a Ridge-regression projection for the coming season. Data comes from nflverse via Python pipelines and refreshes on game-week schedules through GitHub Actions.",
+    tags: ["Next.js", "TypeScript", "Python", "ELO Rating", "Monte Carlo Simulation", "nflverse", "GitHub Actions", "Fantasy Football"],
+    link: "https://samalytics-nfl.vercel.app/",
+    images: ["/samalytics_nfl.png"],
+  },
+  {
+    title: "Samalytics NCAAF Engine",
+    description: "A college football version of Samalytics covering every FBS team. ELO ratings are built from ESPN results, and a committee-proxy model (ELO plus conference strength, record, and losses) picks the College Football Playoff field. A 20,000-simulation Monte Carlo then plays out the 4- and 12-team brackets to give each team its playoff odds. The headline feature is a regular-season win-total model, a regularized XGBoost trained on prior ELO, SP+, recruiting, talent, returning production, transfers, and strength of schedule. It matches Vegas accuracy (about 2.25 wins RMSE, leave-one-season-out) and is shown against the betting line as a lollipop chart of over/under leans. The site also has an interactive CFP bracket, game-by-game win probabilities, live player and team pages from the CFBD API, and an honest recreation of my earlier spread-betting model.",
+    tags: ["Next.js", "TypeScript", "Python", "XGBoost", "ELO Rating", "Monte Carlo Simulation", "CFBD API", "GitHub Actions"],
+    link: "https://samalytics-ncaaf.vercel.app/",
+    images: ["/samalytics_ncaaf.png"],
+  },
+  {
+    title: "Samalytics NHL Engine",
+    description: "The hockey edition of Samalytics, built around a from-scratch NHL Wins Above Replacement model. Every play-by-play event is valued by its effect on goal probability (an XGBoost state-value model, with expected goals for shots). Those values add up to each player's contribution, which is converted to wins against position-specific replacement levels. Summed by team, the WAR tracks real wins at r = 0.82, slightly ahead of MoneyPuck. The site adds team ELO ratings and trends, a weekly games schedule with win probabilities, player pages with season-by-season shooting and WAR, and rink heat maps of shooting percentage by location against the league average.",
+    tags: ["Next.js", "TypeScript", "Python", "XGBoost", "WAR", "Expected Goals", "ELO Rating", "NHL API"],
+    link: "https://samalytics-nhl.vercel.app/",
+    images: ["/samalytics_nhl.png"],
+  },
+  {
     title: "NHL ELO Rating Model & Playoff Simulator",
     description: "An end-to-end NHL analytics pipeline built in R. The model scrapes play-by-play data for a given season, cleans and preprocesses team performance metrics to establish initial ratings, then runs a game-by-game ELO update loop with O(n log n) time complexity to track each team's rating progression across the full season. A separate playoff simulator takes the final ELO ratings, accepts the 16 playoff teams as input, and runs 10,000 Monte Carlo simulations to compute each team's probability of advancing through every round — from the first round all the way to the Stanley Cup.",
     tags: ["R", "ELO Rating", "Monte Carlo Simulation", "Sports Analytics", "Web Scraping"],
