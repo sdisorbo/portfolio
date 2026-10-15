@@ -8,6 +8,6 @@ export interface Wine {
 }
 
 export const wines: Wine[] = [
-  // Add entries here — e.g.:
+  // Add entries here, e.g.:
   // { name: "Barolo Classico", region: "Piedmont, Italy", vintage: 2018, rating: 5, notes: "Exceptional depth, long finish.", date: "2024-11-12" },
 ];

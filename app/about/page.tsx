@@ -49,7 +49,7 @@ export default function About() {
       <div className="space-y-6 text-mahogany/80 leading-relaxed">
         <div>
           <h2 className="font-semibold text-mahogany mb-1">Education</h2>
-          <p>B.S. Data Science – Honors, minor in Classical Civilization — University of Michigan.</p>
+          <p>B.S. Data Science – Honors, minor in Classical Civilization, University of Michigan.</p>
         </div>
         <div>
           <h2 className="font-semibold text-mahogany mb-1">Hometown</h2>

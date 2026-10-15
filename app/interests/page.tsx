@@ -148,7 +148,7 @@ async function getRedSoxPlayoffOdds(): Promise<PlayoffOddsEntry | null> {
 }
 
 function pct(val: number | undefined) {
-  if (val == null) return "—";
+  if (val == null) return "-";
   return `${Math.round(val * 100)}%`;
 }
 
@@ -177,7 +177,7 @@ export default async function Interests() {
       <section>
         <h2 className="text-2xl font-semibold mb-3">Wine</h2>
         <p className="text-mahogany/70 text-sm leading-relaxed mb-6">
-          These are my personal wine ratings — every bottle I&apos;ve tried, scored on a
+          These are my personal wine ratings: every bottle I&apos;ve tried, scored on a
           0–5 scale. Below, a random red and white from the list, refreshed daily.
         </p>
 
@@ -228,7 +228,7 @@ export default async function Interests() {
       <section>
         <h2 className="text-2xl font-semibold mb-4">Baseball</h2>
         <p className="text-mahogany/70 text-sm leading-relaxed mb-6">
-          I was a massive FiveThirtyEight sports analytics fan — it&apos;s what got me into sports analytics and
+          I was a massive FiveThirtyEight sports analytics fan. It&apos;s what got me into sports analytics and
           programming in general. Since the sports pages have since been suspended, I thought I&apos;d do my best to
           recreate their work. Find the full website{" "}
           <a href="https://samalytics-mlb.vercel.app/standings" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
@@ -287,7 +287,7 @@ export default async function Interests() {
             <RedSoxRatingChart data={bosHistory} />
           </>
         ) : (
-          <p className="text-mahogany/40 text-sm italic">MLB data unavailable — check back during the season.</p>
+          <p className="text-mahogany/40 text-sm italic">MLB data unavailable. Check back during the season.</p>
         )}
 
         <p className="mt-4 text-xs text-mahogany/40">
@@ -295,7 +295,7 @@ export default async function Interests() {
           <a href="https://samalytics-mlb.vercel.app/standings" target="_blank" rel="noopener noreferrer" className="hover:text-accent underline">
             MLB Prediction Engine
           </a>
-          {" "}— ELO ratings &amp; playoff odds updated daily.
+          . ELO ratings &amp; playoff odds updated daily.
         </p>
       </section>
     </div>

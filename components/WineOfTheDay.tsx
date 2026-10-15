@@ -106,7 +106,7 @@ export default function WineOfTheDay() {
         </div>
       ) : (
         <p className="text-sm italic text-mahogany/40">
-          No wines yet — add reviews in data/vivino-wines.ts.
+          No wines yet. Add reviews in data/vivino-wines.ts.
         </p>
       )}
     </div>

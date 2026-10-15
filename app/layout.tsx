@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Samuel DiSorbo",
-  description: "Personal portfolio of Samuel Fernando DiSorbo — Data Analyst, Sourcing & Procurement @ Accenture",
+  description: "Personal portfolio of Samuel Fernando DiSorbo, Data Analyst, Sourcing & Procurement @ Accenture",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

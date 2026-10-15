@@ -1,6 +1,6 @@
 export interface CityPin {
   name: string;
-  coordinates: [number, number]; // [longitude, latitude] — react-simple-maps convention
+  coordinates: [number, number]; // [longitude, latitude], react-simple-maps convention
 }
 
 export interface Destination {
