@@ -29,6 +29,13 @@ export const projects: Project[] = [
     images: ["/the_pour.png"],
   },
   {
+    title: "Procurement Hub",
+    description: "A market intelligence web app for sourcing and procurement. It brings together a daily news brief with topic feeds, category pages covering market conditions, price drivers, and suppliers, and commodity benchmarks alongside category indexes I built as equal-weighted baskets of public suppliers (base 100). A quiz tab tests sourcing strategy, including questions generated from current price data. Built with React and Vite, with serverless functions on Vercel that pull headlines from Google News and prices from Yahoo Finance.",
+    tags: ["React", "Vite", "Vercel", "Procurement", "Market Intelligence", "Data Visualization"],
+    link: "https://procurement-hub-pink.vercel.app/",
+    images: ["/procurement_hub.png"],
+  },
+  {
     title: "Wine Copa Mundial",
     description: "A full-stack web app I built to host a \"World Cup\" of wine among friends. Nations are drawn into groups, everyone tastes and votes, and the results advance through group stages, knockouts, and a final. I built it end-to-end using Claude Code as my AI pair programmer, with a React front end, a Supabase (PostgreSQL) backend for real-time voting and standings, version control on GitHub, and continuous deployment on Vercel. It turns a fun social event into a live, interactive bracket everyone can follow from their phones.",
     tags: ["React", "Supabase", "PostgreSQL", "Vercel", "Claude Code", "Full-Stack"],
