@@ -16,6 +16,19 @@ export const projects: Project[] = [
     images: ["/agora1.png.jpeg", "/agora2.png.jpeg", "/agora3.png.jpeg", "/agora4.png.jpeg"],
   },
   {
+    title: "Track",
+    description: "Track is a multiplayer pixel horse racing game I built and run as a live web app. A shared race goes off every 30 minutes, and players bet game money into parimutuel pools (win, top 2, top 3, and parlays), so the odds move with the crowd until post time. Horses age, retire, and breed new generations, and players can follow jockeys and trainers, run their own stable, and climb the leaderboard. Built with Next.js, TypeScript, and Supabase (Postgres, authentication, and scheduled jobs), and deployed on Vercel.",
+    tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Vercel", "Game Design", "Full-Stack"],
+    link: "https://track-alpha-amber.vercel.app/",
+    images: ["/track.png"],
+  },
+  {
+    title: "The Pour",
+    description: "The Pour is a wine journal I run with my mom, Anne. Every two weeks we pick a bottle, research the grape, place, and producer, and score it out of 5. The site turns that archive into something to explore: zoomable region and appellation maps for each wine, a draggable globe showing our top recommendation in each country, and a short guided picker that helps you find your own bottle. Built with Next.js, TypeScript, and D3, using open geographic data for the appellation boundaries.",
+    tags: ["Next.js", "TypeScript", "D3", "Data Visualization", "Geospatial Data", "Wine"],
+    images: ["/the_pour.png"],
+  },
+  {
     title: "Wine Copa Mundial",
     description: "A full-stack web app I built to host a \"World Cup\" of wine among friends. Nations are drawn into groups, everyone tastes and votes, and the results advance through group stages, knockouts, and a final. I built it end-to-end using Claude Code as my AI pair programmer, with a React front end, a Supabase (PostgreSQL) backend for real-time voting and standings, version control on GitHub, and continuous deployment on Vercel. It turns a fun social event into a live, interactive bracket everyone can follow from their phones.",
     tags: ["React", "Supabase", "PostgreSQL", "Vercel", "Claude Code", "Full-Stack"],
